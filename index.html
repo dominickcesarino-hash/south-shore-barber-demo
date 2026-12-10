@@ -5,111 +5,284 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex, nofollow">
 <title>South Shore Barber Shop | Massapequa, NY</title>
-<meta name="description" content="South Shore Barber Shop on Merrick Road in Massapequa, NY. Haircuts, fades, razor cuts and kids' cuts. 4.9 stars from 221 Google reviews.">
+<meta name="description" content="South Shore Barber Shop on Merrick Road in Massapequa, NY. Fades, razor cuts, military cuts and kids' cuts. 4.9 stars from 221 Google reviews. Walk-ins welcome.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Oswald:wght@500;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Abril+Fatface&family=Archivo:wght@400;500;600;700&display=swap" rel="stylesheet">
 <style>
-:root{--ink:#16181d;--paper:#f6f1e7;--red:#1b6fa8;--navy:#12324f;--muted:#6b6458;--line:#e2d9c8}
+:root{
+  --glass:#0e2b3b; --glass-deep:#081c27; --gold:#d4af5f; --gold-light:#f1d998; --gold-dark:#9c7a32;
+  --red:#b5302d; --paper:#fbfaf8; --ink:#1b2128; --muted:#5c6670; --rule:#e4e1da;
+}
 *{box-sizing:border-box;margin:0;padding:0}
-body{font-family:Inter,system-ui,sans-serif;color:var(--ink);background:var(--paper);line-height:1.6}
+html{scroll-behavior:smooth}
+body{font-family:Archivo,system-ui,sans-serif;color:var(--ink);background:var(--paper);font-size:17px;line-height:1.6}
 a{color:inherit}
-.demo{background:#fff4c2;color:#5a4a00;text-align:center;font-size:.85rem;padding:.5rem 1rem;border-bottom:1px solid #e8d77a}
-header{background:var(--ink);color:#fff;position:sticky;top:0;z-index:10}
-.nav{max-width:1100px;margin:auto;display:flex;align-items:center;justify-content:space-between;padding:.9rem 1.25rem}
-.logo{font-family:Oswald,sans-serif;font-size:1.5rem;letter-spacing:.04em;text-transform:uppercase;display:flex;align-items:center;gap:.6rem}
-.pole{width:12px;height:30px;border-radius:6px;background:repeating-linear-gradient(135deg,#c0392b 0 6px,#fff 6px 12px,var(--red) 12px 18px,#fff 18px 24px)}
-.nav a.call{background:var(--red);padding:.55rem 1rem;border-radius:4px;text-decoration:none;font-weight:600;font-size:.95rem}
-.hero{background:linear-gradient(rgba(22,24,29,.82),rgba(22,24,29,.92)),repeating-linear-gradient(135deg,#2a2d34 0 40px,#1f2228 40px 80px);color:#fff;text-align:center;padding:6rem 1.25rem 5rem}
-.hero h1{font-family:Oswald,sans-serif;font-size:clamp(2.6rem,7vw,4.6rem);text-transform:uppercase;letter-spacing:.03em;line-height:1.05}
-.hero p{max-width:620px;margin:1.2rem auto 2rem;color:#d9d4ca;font-size:1.1rem}
-.stars{color:#f5c04a;font-size:1.15rem;margin-bottom:1rem;font-weight:600}
-.btns{display:flex;gap:.8rem;justify-content:center;flex-wrap:wrap}
-.btn{display:inline-block;padding:.85rem 1.6rem;border-radius:4px;font-weight:600;text-decoration:none}
-.btn.red{background:var(--red);color:#fff}.btn.ghost{border:2px solid #fff;color:#fff}
-section{padding:4.5rem 1.25rem}
-.wrap{max-width:1100px;margin:auto}
-h2{font-family:Oswald,sans-serif;font-size:2.2rem;text-transform:uppercase;letter-spacing:.03em;margin-bottom:.4rem}
-.sub{color:var(--muted);margin-bottom:2.2rem}
-.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:1.2rem}
-.card{background:#fff;border:1px solid var(--line);border-radius:8px;padding:1.5rem}
-.card h3{font-family:Oswald,sans-serif;font-size:1.25rem;text-transform:uppercase;margin-bottom:.4rem;color:var(--navy)}
-.card p{color:var(--muted);font-size:.95rem}
-.dark{background:var(--navy);color:#fff}.dark .sub{color:#c8cfe0}
-.reviews{columns:3 300px;column-gap:1.2rem}
-.rev{break-inside:avoid;background:#fff;color:var(--ink);border-radius:8px;padding:1.4rem;margin-bottom:1.2rem}
-.rev .s{color:#e0a82e;letter-spacing:2px}
-.rev p{margin:.5rem 0 .8rem;font-size:.97rem}
-.rev b{font-size:.9rem}
-.rev span{color:var(--muted);font-size:.85rem}
-.visit{display:grid;grid-template-columns:1fr 1fr;gap:2rem}
-table{width:100%;border-collapse:collapse;background:#fff;border:1px solid var(--line);border-radius:8px;overflow:hidden}
-td{padding:.75rem 1rem;border-bottom:1px solid var(--line)}td:last-child{text-align:right;font-weight:600}
-tr.today td{background:#e3f0fa;color:var(--red)}
-.info p{margin-bottom:.9rem}.info strong{display:block;font-family:Oswald,sans-serif;text-transform:uppercase;letter-spacing:.04em;color:var(--navy)}
-iframe{width:100%;height:280px;border:0;border-radius:8px;margin-top:.5rem}
-footer{background:var(--ink);color:#aaa;text-align:center;padding:2rem 1rem;font-size:.85rem}
-.mobilecall{display:none}
-@media(max-width:760px){.visit{grid-template-columns:1fr}.nav a.call{display:none}
-.mobilecall{display:block;position:fixed;bottom:0;left:0;right:0;background:var(--red);color:#fff;text-align:center;padding:1rem;font-weight:700;text-decoration:none;z-index:20}footer{padding-bottom:5rem}}
+:focus-visible{outline:3px solid var(--gold);outline-offset:3px}
+img,svg{display:block}
+
+.demo{background:#fff3c4;color:#5a4800;text-align:center;font-size:.8rem;padding:.45rem 1rem}
+
+/* ---------- The window ---------- */
+.window{position:relative;color:#fff;overflow:hidden;
+  background:
+    linear-gradient(115deg,rgba(255,255,255,0) 30%,rgba(255,255,255,.06) 38%,rgba(255,255,255,0) 46%),
+    linear-gradient(115deg,rgba(255,255,255,0) 52%,rgba(255,255,255,.035) 56%,rgba(255,255,255,0) 60%),
+    radial-gradient(ellipse at 50% 0%,#14405a 0%,var(--glass) 55%,var(--glass-deep) 100%);
+}
+.window-inner{max-width:1120px;margin:auto;padding:2.2rem 1.5rem 4.5rem;display:grid;grid-template-columns:1fr auto;gap:3rem;align-items:center}
+.topline{grid-column:1/-1;display:flex;justify-content:space-between;align-items:center;gap:1rem;font-size:.95rem;color:#c9d6de}
+.topline a{text-decoration:none}
+.status{display:inline-flex;align-items:center;gap:.5rem}
+.dot{width:9px;height:9px;border-radius:50%;background:#7c8a93}
+.status.open .dot{background:#5fd07a;box-shadow:0 0 0 4px rgba(95,208,122,.18)}
+
+.lettering{text-align:center}
+.arch{width:100%;max-width:640px;margin:0 auto;overflow:visible}
+.arch text{font-family:'Abril Fatface',serif;font-size:64px;letter-spacing:3px}
+.sub-letter{font-family:'Abril Fatface',serif;font-size:clamp(2.1rem,5.4vw,3.6rem);line-height:1;margin-top:-.4rem;
+  background:linear-gradient(180deg,var(--gold-light) 0%,var(--gold) 45%,var(--gold-dark) 100%);
+  -webkit-background-clip:text;background-clip:text;color:transparent;
+  filter:drop-shadow(0 2px 0 rgba(0,0,0,.35))}
+.place{margin-top:1.1rem;font-size:1.05rem;color:#dfe7ec}
+.rating{margin-top:1.6rem;display:inline-flex;align-items:baseline;gap:.6rem;border-top:1px solid rgba(212,175,95,.45);border-bottom:1px solid rgba(212,175,95,.45);padding:.55rem 1.2rem}
+.rating strong{font-family:'Abril Fatface',serif;font-size:1.9rem;color:var(--gold-light);font-weight:400}
+.rating span{color:#dfe7ec}
+.actions{margin-top:2rem;display:flex;gap:.9rem;justify-content:center;flex-wrap:wrap}
+.btn{display:inline-block;padding:.9rem 1.6rem;border-radius:3px;font-weight:600;text-decoration:none;font-size:1rem}
+.btn-gold{background:var(--gold);color:var(--glass-deep)}
+.btn-gold:hover{background:var(--gold-light)}
+.btn-line{border:1.5px solid rgba(255,255,255,.55);color:#fff}
+.btn-line:hover{border-color:#fff}
+
+/* barber pole */
+.pole{width:58px;display:flex;flex-direction:column;align-items:center}
+.cap{width:58px;height:26px;border-radius:29px 29px 6px 6px;background:linear-gradient(90deg,#8b8f94,#e9ecef 45%,#9da2a7)}
+.cap.bottom{border-radius:6px 6px 29px 29px}
+.tube{width:44px;height:300px;border-left:2px solid rgba(255,255,255,.5);border-right:2px solid rgba(255,255,255,.5);position:relative;overflow:hidden;
+  background:repeating-linear-gradient(-45deg,var(--red) 0 18px,#fff 18px 36px,#1f4f86 36px 54px,#fff 54px 72px);
+  background-size:100% 203.6px;animation:spin 3.5s linear infinite}
+.tube::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(0,0,0,.35),rgba(255,255,255,.35) 35%,rgba(255,255,255,0) 55%,rgba(0,0,0,.3))}
+@keyframes spin{to{background-position:0 -203.6px}}
+@media (prefers-reduced-motion:reduce){.tube{animation:none}}
+
+/* ---------- Paper sections ---------- */
+.wrap{max-width:1120px;margin:auto;padding:0 1.5rem}
+section{padding:5rem 0}
+h2{font-family:'Abril Fatface',serif;font-weight:400;font-size:clamp(2rem,4vw,2.8rem);line-height:1.1;color:var(--glass)}
+.lede{color:var(--muted);margin-top:.6rem;max-width:56ch}
+
+.board{margin-top:2.6rem;display:grid;grid-template-columns:1fr 1fr;column-gap:4rem}
+.item{padding:1.25rem 0;border-top:1px solid var(--rule)}
+.item h3{font-size:1.2rem;font-weight:700}
+.item p{color:var(--muted);margin-top:.2rem;max-width:44ch}
+
+.chairs{background:var(--glass);color:#fff}
+.chairs h2{color:var(--gold-light)}
+.chairs .lede{color:#b9c8d1}
+.names{margin-top:2.2rem;display:flex;flex-wrap:wrap;gap:1rem 2.8rem}
+.names span{font-family:'Abril Fatface',serif;font-size:clamp(1.8rem,4vw,2.6rem);color:#fff}
+.names small{display:block;font-family:Archivo,sans-serif;font-size:.9rem;color:#b9c8d1;margin-top:.1rem}
+
+.featured{margin-top:2.6rem;max-width:820px}
+.featured blockquote{font-family:'Abril Fatface',serif;font-size:clamp(1.5rem,3.2vw,2.15rem);line-height:1.3;color:var(--glass)}
+.featured blockquote::before{content:"\201C";color:var(--red)}
+.featured blockquote::after{content:"\201D";color:var(--red)}
+.who{margin-top:.9rem;color:var(--muted)}
+.quotes{margin-top:3rem;display:grid;grid-template-columns:repeat(3,1fr);gap:2.4rem}
+.quotes figure{border-left:3px solid var(--gold)}
+.quotes blockquote{padding-left:1.1rem}
+.quotes figcaption{padding-left:1.1rem;margin-top:.7rem;color:var(--muted);font-size:.95rem}
+.stars{color:#c9971c;letter-spacing:2px;font-size:.95rem;padding-left:1.1rem;margin-bottom:.4rem}
+.allrev{margin-top:2.4rem}
+.allrev a{color:var(--glass);font-weight:600}
+
+.visit{border-top:1px solid var(--rule)}
+.visit-grid{margin-top:2.4rem;display:grid;grid-template-columns:1fr 1.2fr;gap:3.5rem;align-items:start}
+table{width:100%;border-collapse:collapse}
+td{padding:.7rem 0;border-bottom:1px solid var(--rule)}
+td:last-child{text-align:right}
+tr.today td{font-weight:700;color:var(--glass)}
+tr.today td:first-child::after{content:"  today";font-weight:500;color:var(--red);font-size:.85rem}
+.addr{font-size:1.15rem;font-weight:600}
+.addr + p{color:var(--muted);margin-top:.2rem}
+.map{width:100%;height:320px;border:0;margin-top:1.4rem;filter:saturate(.85)}
+.contact-actions{margin-top:1.2rem;display:flex;gap:.8rem;flex-wrap:wrap}
+.btn-glass{background:var(--glass);color:#fff}
+.btn-glass:hover{background:#163d52}
+.btn-outline{border:1.5px solid var(--glass);color:var(--glass)}
+
+footer{background:var(--glass-deep);color:#9fb0ba;padding:2.4rem 1.5rem 2.6rem;text-align:center;font-size:.92rem}
+footer strong{font-family:'Abril Fatface',serif;font-weight:400;color:var(--gold);font-size:1.3rem;display:block;margin-bottom:.4rem}
+
+.callbar{display:none}
+
+@media (max-width:820px){
+  .window-inner{grid-template-columns:1fr;padding-bottom:3.5rem}
+  .pole{display:none}
+  .topline .phone{display:none}
+  .board{grid-template-columns:1fr}
+  .quotes{grid-template-columns:1fr}
+  .visit-grid{grid-template-columns:1fr;gap:2.4rem}
+  section{padding:3.8rem 0}
+  .callbar{display:block;position:fixed;left:0;right:0;bottom:0;z-index:20;background:var(--gold);color:var(--glass-deep);text-align:center;padding:1rem;font-weight:700;text-decoration:none}
+  footer{padding-bottom:5.5rem}
+}
 </style>
 </head>
 <body>
 <div class="demo">Demo preview made for South Shore Barber Shop. This is not the shop's official website yet.</div>
-<header><div class="nav"><div class="logo"><span class="pole"></span>South Shore Barber Shop</div><a class="call" href="tel:+15167994884">Call (516) 799-4884</a></div></header>
 
-<div class="hero">
-  <div class="stars">★★★★★ 4.9 on Google · 221 reviews</div>
-  <h1>Massapequa's<br>Neighborhood Barber</h1>
-  <p>Fades, razor cuts and kids' cuts on Merrick Road, from a crew that treats you like family. Walk-ins welcome.</p>
-  <div class="btns"><a class="btn red" href="tel:+15167994884">Call Now</a><a class="btn ghost" href="#visit">Hours &amp; Directions</a></div>
-</div>
+<header class="window">
+  <div class="window-inner">
+    <div class="topline">
+      <span class="status" id="status"><span class="dot"></span><span id="status-text">Walk-ins welcome</span></span>
+      <a class="phone" href="tel:+15167994884">(516) 799-4884</a>
+    </div>
 
-<section id="services"><div class="wrap">
-  <h2>Services</h2><p class="sub">Classic barbering for men and kids.</p>
-  <div class="grid">
-    <div class="card"><h3>Haircuts &amp; Fades</h3><p>Fades, scissor cuts and long cuts, done the way you ask.</p></div>
-    <div class="card"><h3>Razor &amp; Military Cuts</h3><p>Sharp razor cuts and clean military styles.</p></div>
-    <div class="card"><h3>Kids' Cuts</h3><p>A family shop where kids get great cuts too.</p></div>
-    <div class="card"><h3>Waxing &amp; Brows</h3><p>Ear, eyebrow and nose waxing, plus eyebrow tinting.</p></div>
-    <div class="card"><h3>The Finishing Touch</h3><p>A shoulder massage after your haircut.</p></div>
-  </div>
-</div></section>
+    <div class="lettering">
+      <svg class="arch" viewBox="0 0 640 170" role="img" aria-label="South Shore">
+        <defs>
+          <linearGradient id="leaf" x1="0" y1="0" x2="0" y2="1">
+            <stop offset="0" stop-color="#f1d998"/><stop offset=".45" stop-color="#d4af5f"/><stop offset="1" stop-color="#9c7a32"/>
+          </linearGradient>
+          <path id="curve" d="M 40 160 Q 320 10 600 160"/>
+        </defs>
+        <text fill="rgba(0,0,0,.35)" transform="translate(0 3)"><textPath href="#curve" startOffset="50%" text-anchor="middle">SOUTH SHORE</textPath></text>
+        <text fill="url(#leaf)"><textPath href="#curve" startOffset="50%" text-anchor="middle">SOUTH SHORE</textPath></text>
+      </svg>
+      <h1 class="sub-letter">Barber Shop</h1>
+      <p class="place">4129 Merrick Road, Massapequa</p>
+      <div class="rating"><strong>4.9</strong><span>stars from 221 Google reviews</span></div>
+      <div class="actions">
+        <a class="btn btn-gold" href="tel:+15167994884">Call (516) 799-4884</a>
+        <a class="btn btn-line" href="#visit">Hours and directions</a>
+      </div>
+    </div>
 
-<section class="dark" id="reviews"><div class="wrap">
-  <h2>What Customers Say</h2><p class="sub">Real reviews from Google.</p>
-  <div class="reviews">
-    <div class="rev"><div class="s">★★★★★</div><p>"South shore barber never disappoints they all treat you like family, had Arden cut my hair and it came out just like I asked. They fully listen to what you ask for and do it perfectly..."</p><b>Marco R.</b> <span>· Google review</span></div>
-    <div class="rev"><div class="s">★★★★★</div><p>"If you are in search of a barber in the Seaford/Massapequa area, I highly recommend South Shore Barber Shop. Avi, Gabi, and the rest of the guys are all very genuine guys that will give a great haircut and friendly conversation."</p><b>Brian G.</b> <span>· Google review</span></div>
-    <div class="rev"><div class="s">★★★★★</div><p>"I’ve been coming to this barber shop ever since I was a little kid with my dad so I already knew these guys were great."</p><b>Matthew B.</b> <span>· Google review</span></div>
-    <div class="rev"><div class="s">★★★★★</div><p>"Great spot! Three barbers working and no wait when we walked in. Avi and Sam both did a fantastic job on my kid and me. Friendly, quick, and great cuts. Definitely recommend!"</p><b>Michael S.</b> <span>· Google review</span></div>
-    <div class="rev"><div class="s">★★★★★</div><p>"Great friendly service from each barber and they offer ear, eyebrow, nose waxing. Finishing touch shoulder massage after your haircut. Been coming for years and the service is always great."</p><b>Neil I.</b> <span>· Google review</span></div>
-    <div class="rev"><div class="s">★★★★★</div><p>"I had a great experience with Johnny! He’s a professional barber who pays attention to detail and takes his time to make sure everything looks perfect. Great customer service, friendly atmosphere, and excellent haircuts."</p><b>Jonibek K.</b> <span>· Google review</span></div>
-    <div class="rev"><div class="s">★★★★★</div><p>"I’ve been coming here for years and they’re always amazing. Fast, friendly, and excellent service. Sam and Avi are the best, and I know my haircut will come out great every time!"</p><b>Joey A.</b> <span>· Google review</span></div>
-  </div>
-</div></section>
-
-<section id="visit"><div class="wrap">
-  <h2>Visit Us</h2><p class="sub">Walk-ins welcome. Call ahead if you're short on time.</p>
-  <div class="visit">
-    <table id="hours">
-      <tr data-d="1"><td>Monday</td><td>9:00 AM – 7:00 PM</td></tr>
-      <tr data-d="2"><td>Tuesday</td><td>9:00 AM – 7:00 PM</td></tr>
-      <tr data-d="3"><td>Wednesday</td><td>9:00 AM – 7:00 PM</td></tr>
-      <tr data-d="4"><td>Thursday</td><td>9:00 AM – 7:00 PM</td></tr>
-      <tr data-d="5"><td>Friday</td><td>8:30 AM – 6:00 PM</td></tr>
-      <tr data-d="6"><td>Saturday</td><td>Closed</td></tr>
-      <tr data-d="0"><td>Sunday</td><td>8:00 AM – 5:00 PM</td></tr>
-    </table>
-    <div class="info">
-      <p><strong>Address</strong>4129 Merrick Rd, Massapequa, NY 11758</p>
-      <p><strong>Phone</strong><a href="tel:+15167994884">(516) 799-4884</a></p>
-      <iframe loading="lazy" title="Map" src="https://www.google.com/maps?q=South+Shore+Barber+Shop,+4129+Merrick+Rd,+Massapequa,+NY+11758&output=embed"></iframe>
+    <div class="pole" aria-hidden="true">
+      <div class="cap"></div><div class="tube"></div><div class="cap bottom"></div>
     </div>
   </div>
-</div></section>
+</header>
 
-<footer>© South Shore Barber Shop · 4129 Merrick Rd, Massapequa, NY 11758 · (516) 799-4884</footer>
-<a class="mobilecall" href="tel:+15167994884">📞 Tap to Call (516) 799-4884</a>
-<script>var t=document.querySelector('tr[data-d="'+new Date().getDay()+'"]');if(t)t.className='today';</script>
+<main>
+<section id="services">
+  <div class="wrap">
+    <h2>What we do</h2>
+    <p class="lede">Classic barbering for men and kids. Cuts finish with a shoulder massage.</p>
+    <div class="board">
+      <div class="item"><h3>Haircuts and fades</h3><p>Skin fades, scissor cuts and longer styles, cut the way you ask for it.</p></div>
+      <div class="item"><h3>Razor and military cuts</h3><p>Sharp razor work and clean, short military styles.</p></div>
+      <div class="item"><h3>Kids' cuts</h3><p>Some regulars started coming here as kids with their dads.</p></div>
+      <div class="item"><h3>Waxing and brows</h3><p>Ear, eyebrow and nose waxing, plus eyebrow tinting.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="chairs">
+  <div class="wrap">
+    <h2>Ask for them by name</h2>
+    <p class="lede">The barbers customers mention most in their reviews.</p>
+    <div class="names">
+      <span>Avi</span><span>Sam</span><span>Arden</span><span>Gabi<small>"Ask for G"</small></span><span>Johnny</span>
+    </div>
+  </div>
+</section>
+
+<section id="reviews">
+  <div class="wrap">
+    <h2>Regulars for years</h2>
+    <figure class="featured">
+      <blockquote>I've been coming to this barber shop ever since I was a little kid with my dad so I already knew these guys were great.</blockquote>
+      <figcaption class="who">Matthew B., Google review</figcaption>
+    </figure>
+    <div class="quotes">
+      <figure>
+        <div class="stars" aria-label="5 stars">★★★★★</div>
+        <blockquote>If you are in search of a barber in the Seaford/Massapequa area, I highly recommend South Shore Barber Shop. Avi, Gabi, and the rest of the guys are all very genuine guys.</blockquote>
+        <figcaption>Brian G.</figcaption>
+      </figure>
+      <figure>
+        <div class="stars" aria-label="5 stars">★★★★★</div>
+        <blockquote>Great spot! Three barbers working and no wait when we walked in. Avi and Sam both did a fantastic job on my kid and me.</blockquote>
+        <figcaption>Michael S.</figcaption>
+      </figure>
+      <figure>
+        <div class="stars" aria-label="5 stars">★★★★★</div>
+        <blockquote>They all treat you like family, had Arden cut my hair and it came out just like I asked. They fully listen to what you ask for and do it perfectly.</blockquote>
+        <figcaption>Marco R.</figcaption>
+      </figure>
+      <figure>
+        <div class="stars" aria-label="5 stars">★★★★★</div>
+        <blockquote>Great friendly service from each barber... Finishing touch shoulder massage after your haircut. Been coming for years and the service is always great.</blockquote>
+        <figcaption>Neil I.</figcaption>
+      </figure>
+      <figure>
+        <div class="stars" aria-label="5 stars">★★★★★</div>
+        <blockquote>I had a great experience with Johnny! He's a professional barber who pays attention to detail and takes his time to make sure everything looks perfect.</blockquote>
+        <figcaption>Jonibek K.</figcaption>
+      </figure>
+      <figure>
+        <div class="stars" aria-label="5 stars">★★★★★</div>
+        <blockquote>I've been coming here for years and they're always amazing. Fast, friendly, and excellent service. Sam and Avi are the best.</blockquote>
+        <figcaption>Joey A.</figcaption>
+      </figure>
+    </div>
+    <p class="allrev"><a href="https://maps.google.com/maps?cid=10475210320988585355" target="_blank" rel="noopener">Read all 221 reviews on Google</a></p>
+  </div>
+</section>
+
+<section id="visit" class="visit">
+  <div class="wrap">
+    <h2>Come on in</h2>
+    <p class="lede">Walk-ins are welcome. Monday, Tuesday and Thursday evenings are usually the quietest.</p>
+    <div class="visit-grid">
+      <table aria-label="Opening hours">
+        <tbody id="hours">
+          <tr data-d="1"><td>Monday</td><td>9:00 AM to 7:00 PM</td></tr>
+          <tr data-d="2"><td>Tuesday</td><td>9:00 AM to 7:00 PM</td></tr>
+          <tr data-d="3"><td>Wednesday</td><td>9:00 AM to 7:00 PM</td></tr>
+          <tr data-d="4"><td>Thursday</td><td>9:00 AM to 7:00 PM</td></tr>
+          <tr data-d="5"><td>Friday</td><td>8:30 AM to 6:00 PM</td></tr>
+          <tr data-d="6"><td>Saturday</td><td>Closed</td></tr>
+          <tr data-d="0"><td>Sunday</td><td>8:00 AM to 5:00 PM</td></tr>
+        </tbody>
+      </table>
+      <div>
+        <p class="addr">4129 Merrick Rd, Massapequa, NY 11758</p>
+                <div class="contact-actions">
+          <a class="btn btn-glass" href="tel:+15167994884">Call (516) 799-4884</a>
+          <a class="btn btn-outline" href="https://www.google.com/maps/dir/?api=1&destination=South+Shore+Barber+Shop,+4129+Merrick+Rd,+Massapequa,+NY+11758" target="_blank" rel="noopener">Get directions</a>
+        </div>
+        <iframe class="map" loading="lazy" title="Map to South Shore Barber Shop" src="https://www.google.com/maps?q=South+Shore+Barber+Shop,+4129+Merrick+Rd,+Massapequa,+NY+11758&output=embed"></iframe>
+      </div>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <strong>South Shore Barber Shop</strong>
+  4129 Merrick Rd, Massapequa, NY 11758<br>(516) 799-4884
+</footer>
+<a class="callbar" href="tel:+15167994884">Call (516) 799-4884</a>
+
+<script>
+(function(){
+  // [open, close] in minutes after midnight, by day (0 = Sunday)
+  var H={0:[480,1020],1:[540,1140],2:[540,1140],3:[540,1140],4:[540,1140],5:[510,1080],6:null};
+  var now=new Date(), d=now.getDay(), m=now.getHours()*60+now.getMinutes();
+  var row=document.querySelector('tr[data-d="'+d+'"]'); if(row) row.className='today';
+  var h=H[d], el=document.getElementById('status'), tx=document.getElementById('status-text');
+  function fmt(x){var hh=Math.floor(x/60),mm=x%60,ap=hh>=12?'PM':'AM';hh=hh%12||12;return hh+(mm?':'+(mm<10?'0':'')+mm:'')+' '+ap;}
+  if(h && m>=h[0] && m<h[1]){el.className='status open';tx.textContent='Open now, until '+fmt(h[1]);}
+  else{
+    for(var i=0;i<7;i++){var dd=(d+i)%7,hx=H[dd]; if(hx && (i>0 || m<hx[0])){
+      var names=['Sunday','Monday','Tuesday','Wednesday','Thursday','Friday','Saturday'];
+      tx.textContent='Closed now. Opens '+(i===0?'today':i===1?'tomorrow':names[dd])+' at '+fmt(hx[0]);break;}}
+  }
+})();
+</script>
 </body>
 </html>
